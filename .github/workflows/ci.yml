@@ -30,6 +30,9 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Check public examples
+        run: python3 .github/check-public-examples.py
+
       - name: Exercise the lane and acceptance programs
         run: node --test --import ./test/fail-on-console-error.mjs test/ci-policy.integration.mjs actions/check-pr-dependencies/*.test.mjs actions/public-npm-dependencies/*.test.mjs
 
