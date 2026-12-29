@@ -5,7 +5,7 @@
 Every EzClassify app and repository shares one issue tracker:
 [ezclassify/ezclassify](https://github.com/ezclassify/ezclassify). Open an
 issue there and choose a form: a bug in a deployed app (Studio, the REST API,
-MCP server, CLI, SSO, or an installation), a bug in a library, UI component or
+MCP server, SSO, or an installation), a bug in a library, UI component or
 the website, a feature request, or a documentation problem. Then pick the app
 you are using under "What are you using?". Pick "Not sure" if you
 cannot tell. Search the
